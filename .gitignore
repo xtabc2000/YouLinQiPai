@@ -1,0 +1,14 @@
+.DS_Store
+node_modules/
+*.log
+npm-debug.log*
+
+# Cocos Creator
+client/temp/
+client/library/
+client/local/
+client/build/
+
+# Editor
+.vscode/
+.idea/
